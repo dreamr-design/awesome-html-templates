@@ -35,8 +35,8 @@ A template gives you a finished website to start from: pick one, put in your own
 
 ## Business and landing pages
 
-- [Bramblecut](https://github.com/dreamr-design/farm-csa-html) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
-- [Brasswick](https://github.com/dreamr-design/coffee-roaster-html) - A specialty coffee roaster.
+- [Bramblecut](https://github.com/dreamr-design/bramblecut-html) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
+- [Brasswick](https://github.com/dreamr-design/brasswick-html) - A specialty coffee roaster.
 - [Discord Bot Website Template](https://github.com/hadi-4100/Discord-bot-website-template) - Dark site for a Discord bot, with feature sections and a searchable list of its commands.
 - [InstaLanding.ai](https://github.com/RayVelez27/instalanding.ai) - Library of landing pages, each one a single HTML file to copy with no build step.
 

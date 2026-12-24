@@ -40,6 +40,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [Discord Bot Website Template](https://github.com/hadi-4100/Discord-bot-website-template) - Dark site for a Discord bot, with feature sections and a searchable list of its commands.
 - [InstaLanding.ai](https://github.com/RayVelez27/instalanding.ai) - Library of landing pages, each one a single HTML file to copy with no build step.
 - [Merrow](https://github.com/dreamr-design/merrow-html) - A luxury real estate brokerage: listings, services, fees.
+- [Otterlight](https://github.com/dreamr-design/otterlight-html) - A modern dental clinic: calm, friendly, treatment plans.
 
 ## Portfolios and resumes
 

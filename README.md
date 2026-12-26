@@ -41,6 +41,7 @@ A template gives you a finished website to start from: pick one, put in your own
 - [InstaLanding.ai](https://github.com/RayVelez27/instalanding.ai) - Library of landing pages, each one a single HTML file to copy with no build step.
 - [Merrow](https://github.com/dreamr-design/merrow-html) - A luxury real estate brokerage: listings, services, fees.
 - [Otterlight](https://github.com/dreamr-design/otterlight-html) - A modern dental clinic: calm, friendly, treatment plans.
+- [Surgehall](https://github.com/dreamr-design/surgehall-html) - A high-energy fitness studio: classes, coaching, memberships.
 
 ## Portfolios and resumes
 
